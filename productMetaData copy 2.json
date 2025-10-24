@@ -1,0 +1,60 @@
+{
+  "rows": [
+    {
+      "category": "BANNER",
+      "products": [{
+          "id": "prod-000",
+          "title": "Portable Bluetooth Speaker",
+          "description": "Take your music anywhere",
+          "price": "49.99",
+          "thumbnail_url": "https://rukminim2.flixcart.com/fk-p-flap/3240/540/image/2e0cab94b70697c9.jpeg?q=60",
+          "overlay_label": "Flipkart"
+        }]
+    },
+    {
+      "category": "Featured Products",
+      "products": [
+        {
+          "id": "prod-003",
+          "title": "Leather Wallet",
+          "description": "Classic and durable",
+          "price": "30",
+          "thumbnail_url": "https://rukminim2.flixcart.com/image/612/612/xif0q/watch/o/m/l/1-black-white-numbered-black-m2-touch-a-digital-watch-for-boys-original-imahgxmw8s7ah5fn.jpeg?q=70",
+          "overlay_label": "Flipkart"
+        },
+                {
+          "id": "prod-003",
+          "title": "Leather Wallet",
+          "description": "Classic and durable",
+          "price": "30",
+          "thumbnail_url": "https://rukminim2.flixcart.com/image/612/612/xif0q/watch/o/m/l/1-black-white-numbered-black-m2-touch-a-digital-watch-for-boys-original-imahgxmw8s7ah5fn.jpeg?q=70",
+          "overlay_label": "Flipkart"
+        },
+                {
+          "id": "prod-003",
+          "title": "Leather Wallet",
+          "description": "Classic and durable",
+          "price": "30",
+          "thumbnail_url": "https://rukminim2.flixcart.com/image/612/612/xif0q/watch/o/m/l/1-black-white-numbered-black-m2-touch-a-digital-watch-for-boys-original-imahgxmw8s7ah5fn.jpeg?q=70",
+          "overlay_label": "Flipkart"
+        },
+                {
+          "id": "prod-003",
+          "title": "Leather Wallet",
+          "description": "Classic and durable",
+          "price": "30",
+          "thumbnail_url": "https://rukminim2.flixcart.com/image/612/612/xif0q/watch/o/m/l/1-black-white-numbered-black-m2-touch-a-digital-watch-for-boys-original-imahgxmw8s7ah5fn.jpeg?q=70",
+          "overlay_label": "Flipkart"
+        },
+                {
+          "id": "prod-003",
+          "title": "Leather Wallet",
+          "description": "Classic and durable",
+          "price": "30",
+          "thumbnail_url": "https://rukminim2.flixcart.com/image/612/612/xif0q/watch/o/m/l/1-black-white-numbered-black-m2-touch-a-digital-watch-for-boys-original-imahgxmw8s7ah5fn.jpeg?q=70",
+          "overlay_label": "Flipkart"
+        }
+      ]
+    }
+  ]
+}

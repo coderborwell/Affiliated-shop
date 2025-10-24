@@ -1,0 +1,203 @@
+{
+  "rows": [
+    {
+      "category": "BANNER",
+      "products": [{
+          "id": "prod-000",
+          "title": "Portable Bluetooth Speaker",
+          "description": "Take your music anywhere",
+          "price": "49.99",
+          "thumbnail_url": "https://rukminim2.flixcart.com/fk-p-flap/3240/540/image/2e0cab94b70697c9.jpeg?q=60",
+          "overlay_label": "Flipkart"
+        }]
+    },
+    {
+      "category": "Featured Products",
+      "products": [
+        {
+          "id": "prod-003",
+          "title": "Leather Wallet",
+          "description": "Classic and durable",
+          "price": "30",
+          "thumbnail_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuAvS5bf7DZWenOd_tm3x0t9wPUCn01X8CCH_lYKS7309jCLSZnRnwXE6p3fjrdN_UVhcqQ2FXQ1jyrGvi9Zw_KXVPXiLR2ysVAlL4wqerYjd6hw9I8nhTJgebmsXtoXNnx0cvm0wTGxSTdGe2uOkQWYY0ZQLxb2NQnvct3i4tfeOFWFY09q2EWxtwHTWjEC6CfLTNsKlXfvSvvNBxxJ1LzQ4v34WmUFNv7uKDAjqTiAo-tetaIEofkTHDbB0sYFfWptR4cMtfPjX4A",
+          "overlay_label": "Flipkart"
+        },
+        {
+          "id": "prod-004",
+          "title": "Sunglasses",
+          "description": "Stylish eye protection",
+          "price": "50",
+          "thumbnail_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuCwSZ6K4gCcsI2AXXcolfnr085F2O_qjZcRmqxHpl6kJqasNKdoO39Q5vSxsvZRyGRIFFJPNUSKKmEw2d3zo78sELT27fFdqqBB1Kq4amCCo5nxssZnuyNOBuRUVQzbe8mz_EX3Er44Q7IVNAmYjhnvRaLYzTgxHeViAYyGvpAAVrw1-HfHaCPPrORPxsOukvvbLOaYXn-Sl3FoEZSlTEAj_wB4_UT_WnM57Fasy0r3T7NWHhLtMEI2uCUKhj6dHdKfQPpQh0g1eag",
+          "overlay_label": "Flipkart"
+        },
+        {
+          "id": "prod-005",
+          "title": "Travel Backpack",
+          "description": "Carry your essentials",
+          "price": "90",
+          "thumbnail_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuCc3U7nQjjRnBMHp_pMnabtN202AGP9LTwEgr-bVmB9dwiLS8FACUG__WEwLAz57XPKcreRzJWVxL-QE7wEKXSDJOJQJRVQpkJtDIGBHhWs850INso9M134GyHCv9VD9C9RMQ64905P4-I_-n_G0KOyMBYfQ-QyzuHgjK7xDwIX4uLS2DsGNO7It9Vir3iZCVLozxXWRjKoKCJoJVLB8yv7lf0YXeOXa7cGj8J59iQzoya8k5cqABQwW8UI0D3KbtGznP7mF1JUbTI",
+          "overlay_label": "Flipkart"
+        },
+        {
+          "id": "prod-006",
+          "title": "Running Shoes",
+          "description": "Comfortable and supportive",
+          "price": "110",
+          "thumbnail_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuAzNzUdykjmaqJ4JWo2zr9zjz8jPpbtGZwOc-3gFlPcozHzrNIKw1RYjsNF5fHIcbYfPgTY9XMJCJeBCLDm_Tvlh8AAvOcPWwnoigFmkQjoYBQAHGMRwQcb8voJfXE-8hiko8iqxkgoHHROWezXWNXtsvVRIGDuRrj7ybx_Ez_rtiPqKWFMjirI8B_qrZAR3Aj-RqvD1cIJ2p3_uPOW4PUHqiwxnEl9tKmYr8VudoT46n8MqUKx8cWDo0D3CmIC7_IGElJH41zYUBM",
+          "overlay_label": "Flipkart"
+        },
+        {
+          "id": "prod-007",
+          "title": "Leather Wallet",
+          "description": "Classic and durable",
+          "price": "25",
+          "thumbnail_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuDgejGkC0TvgYSS3Kea9g0YA_wM0pq65f7kxzO2zocxfZqRhHX-8U200reAHT0CBsAp5FLT9Kq3kooDwANAXzFdIONCTTWU7Wb6bIW4nCO_dBSr-AKzfR8s57fJwQ7b4HkLaVhcm4xQIChQeRhBCyNM85LLyoFIPwZv3uK1K7UZuWsLL7qV-KUFg0EgcJwBN124Lk8zoW9jNcbD7lPwTbJDwpjXQr1t7khCti0Y7qD029K5sJF7Yf_OH8nMrLbTRSHiTweYwsRQKU8",
+          "overlay_label": "Flipkart"
+        }
+      ]
+    },
+    {
+      "category": "New Arrivals",
+      "products": [
+        {
+          "id": "prod-003",
+          "title": "Leather Wallet",
+          "description": "Classic and durable",
+          "price": "30",
+          "thumbnail_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuAvS5bf7DZWenOd_tm3x0t9wPUCn01X8CCH_lYKS7309jCLSZnRnwXE6p3fjrdN_UVhcqQ2FXQ1jyrGvi9Zw_KXVPXiLR2ysVAlL4wqerYjd6hw9I8nhTJgebmsXtoXNnx0cvm0wTGxSTdGe2uOkQWYY0ZQLxb2NQnvct3i4tfeOFWFY09q2EWxtwHTWjEC6CfLTNsKlXfvSvvNBxxJ1LzQ4v34WmUFNv7uKDAjqTiAo-tetaIEofkTHDbB0sYFfWptR4cMtfPjX4A",
+          "overlay_label": "Flipkart"
+        },
+        {
+          "id": "prod-004",
+          "title": "Sunglasses",
+          "description": "Stylish eye protection",
+          "price": "50",
+          "thumbnail_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuCwSZ6K4gCcsI2AXXcolfnr085F2O_qjZcRmqxHpl6kJqasNKdoO39Q5vSxsvZRyGRIFFJPNUSKKmEw2d3zo78sELT27fFdqqBB1Kq4amCCo5nxssZnuyNOBuRUVQzbe8mz_EX3Er44Q7IVNAmYjhnvRaLYzTgxHeViAYyGvpAAVrw1-HfHaCPPrORPxsOukvvbLOaYXn-Sl3FoEZSlTEAj_wB4_UT_WnM57Fasy0r3T7NWHhLtMEI2uCUKhj6dHdKfQPpQh0g1eag",
+          "overlay_label": "Flipkart"
+        },
+        {
+          "id": "prod-005",
+          "title": "Travel Backpack",
+          "description": "Carry your essentials",
+          "price": "90",
+          "thumbnail_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuCc3U7nQjjRnBMHp_pMnabtN202AGP9LTwEgr-bVmB9dwiLS8FACUG__WEwLAz57XPKcreRzJWVxL-QE7wEKXSDJOJQJRVQpkJtDIGBHhWs850INso9M134GyHCv9VD9C9RMQ64905P4-I_-n_G0KOyMBYfQ-QyzuHgjK7xDwIX4uLS2DsGNO7It9Vir3iZCVLozxXWRjKoKCJoJVLB8yv7lf0YXeOXa7cGj8J59iQzoya8k5cqABQwW8UI0D3KbtGznP7mF1JUbTI",
+          "overlay_label": "Flipkart"
+        },
+        {
+          "id": "prod-006",
+          "title": "Running Shoes",
+          "description": "Comfortable and supportive",
+          "price": "110",
+          "thumbnail_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuAzNzUdykjmaqJ4JWo2zr9zjz8jPpbtGZwOc-3gFlPcozHzrNIKw1RYjsNF5fHIcbYfPgTY9XMJCJeBCLDm_Tvlh8AAvOcPWwnoigFmkQjoYBQAHGMRwQcb8voJfXE-8hiko8iqxkgoHHROWezXWNXtsvVRIGDuRrj7ybx_Ez_rtiPqKWFMjirI8B_qrZAR3Aj-RqvD1cIJ2p3_uPOW4PUHqiwxnEl9tKmYr8VudoT46n8MqUKx8cWDo0D3CmIC7_IGElJH41zYUBM",
+          "overlay_label": "Flipkart"
+        },
+        {
+          "id": "prod-007",
+          "title": "Leather Wallet",
+          "description": "Classic and durable",
+          "price": "25",
+          "thumbnail_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuDgejGkC0TvgYSS3Kea9g0YA_wM0pq65f7kxzO2zocxfZqRhHX-8U200reAHT0CBsAp5FLT9Kq3kooDwANAXzFdIONCTTWU7Wb6bIW4nCO_dBSr-AKzfR8s57fJwQ7b4HkLaVhcm4xQIChQeRhBCyNM85LLyoFIPwZv3uK1K7UZuWsLL7qV-KUFg0EgcJwBN124Lk8zoW9jNcbD7lPwTbJDwpjXQr1t7khCti0Y7qD029K5sJF7Yf_OH8nMrLbTRSHiTweYwsRQKU8",
+          "overlay_label": "Flipkart"
+        },
+        {
+          "id": "prod-008",
+          "title": "Sunglasses",
+          "description": "Stylish eye protection",
+          "price": "45",
+          "thumbnail_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuCcxwluK3I261C2VoRKt9lX0TyBbL6sjiV03LOTY_L-Ijsa2VnDrTs_A3UzOw8jug5n1dcmpsXoIy5NVfWgSfkXn7qje93IEL6HrYCF0RfVdcsyHeHWpsy-D0VJ2CXbDCkTWWxFG4zaJu9ygIc1MdunwIK67EwVn4GmmqaGjjUEWK5pbJsuPlptpQG_FZ7BHyxXdlKrLNe4yrN-GdYPvE686erdfnHC-xIBDF5C0QLlVd5J6FDTyUpzo9nDUB9MouIZ9E3vbPTCdqA",
+          "overlay_label": "Flipkart"
+        }
+      ]
+    },
+    {
+      "category": "Best Sellers",
+      "products": [
+        {
+          "id": "prod-009",
+          "title": "Coffee Maker",
+          "description": "Brew your perfect cup",
+          "price": "70",
+          "thumbnail_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuBceY4_c7kVCvvWzurF7wKHj7jdtYAmiM0lSZiPtuXM_JgWW63_yfeqCxc22t3ArHJLa81rxSJqFvKDdIVYWU6_vKUjyVF8zaijGpkZzx63-XIS6efOTbI7-EZLXRRn2bex3nU_SSt7UKaUaCOX6OxkO92d3JIEW8VPtYDNn1fJXdm4n7k0ezowmjQ9uYlGz-HRmfLEnhRVRKHioM1zlmYbDfw1TuzRNn_U8ZLtsPAFrkSz1dj0qJ1E3qcxyruveNIsqdRkD2TbUIs",
+          "overlay_label": "Flipkart"
+        },
+        {
+          "id": "prod-010",
+          "title": "Electric Kettle",
+          "description": "Boil water quickly",
+          "price": "35",
+          "thumbnail_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuD4UUnc0wmpGwCOuQe9o-ujVqOKmMCJAkwioAne9CsvgqfiJCObLMltmxn22y-ycUAZZFT9pSbAL2DbWGPTmxIm9rPvvuqzn4Y-WAgUooF5-vSYKMwtxVZ0Nz18QOJUVRkmhaMMC17-wuvWaldgjr3AiGfZXRCAOtzDORUzdC91D1LOe0nie-98OGbTmhf98aa33N0zTDammguX0uwzWnd_uXJmz9_chMkuVGO0B2ns7x4h2CmV_B5EUIv8IOU3Dkp_EfKavENsaX4",
+          "overlay_label": "Flipkart"
+        },
+        {
+          "id": "prod-011",
+          "title": "Toaster Oven",
+          "description": "Versatile cooking appliance",
+          "price": "85",
+          "thumbnail_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuDQiL41V18SiUFZbo8wW8SE2HW3Kx7oSql8tMCK8RqCPaa2kXp8-6CtJ_lmiX34F_AbloFBRmXU2sFh6O_j9f3M2wZtT-7GxJpUgKL64KWaSMm9hhd2u_hH9mCd-eMirbucUppWx_h0Gb8B0yrbIU2uVMLqo64rqqgQ7PiC6BrxHgRsXplCuA3ZJfEUi0DTLPylw2ah-9oyyGuVKqzT2xe9bfG3hNrUbApq8vl5XnsCpFZllNN_sjEemYYPBX28_IVdBLdFW6MAB_Y",
+          "overlay_label": "Flipkart"
+        },
+        {
+          "id": "prod-012",
+          "title": "Blender",
+          "description": "Smooth and powerful blending",
+          "price": "65",
+          "thumbnail_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuCIRTXMcpbVs9akroNPrreGiKNe8nBHZLhsR8UWb1G4U5ghfHpFMBhT0pFk2_nirK6uPkNbyZYpgf1UDqBhsXcbp3XG6HA7jg-56NfCpun4M7ralV2SAs7m9Q7g5I4u934onJeeflvQ07NY5XKeM9yczPOjulrnLgcA_coyr6jNlUZ2RAqH9LfpJWrnbOZMY7jIczaDHqzXxQK-lUM9NTQlwPTA3XA2MKvAOYU2ElR5_d0QcqTJPmrI1R8X3UtqVNsOPCFJgZZURuM",
+          "overlay_label": "Flipkart"
+        }
+      ]
+    },
+    {
+      "category": "Accessories",
+      "products": [
+        {
+          "id": "prod-013",
+          "title": "Phone Case",
+          "description": "Protect your device",
+          "price": "15",
+          "thumbnail_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuCX6lR0B_s_pLCq4FUcm_pZGEC_8k0hGjHif8Bqv_L_Pg-NPlBWSUetrFtyByCZoik6EOsnWDpPtubJRBghc3hCWfdBs0gw1RYy10IdfudTo---GfWhUD0soGTIHz_auWKMqsbwv-CdBOaf7_zIrhstfsgHAEhibL0c806SNsvTZc37iOqwltgZZ-IttPuiqJPBakrC4Pdu9c98-Mv3Saqk7KU5la04A3-iUMmySEDKZJf9mCi4sWuAVaPxNUbHjmtCCR6ZDP7Zqg0",
+          "overlay_label": "Flipkart"
+        },
+        {
+          "id": "prod-014",
+          "title": "Screen Protector",
+          "description": "Scratch-resistant",
+          "price": "10",
+          "thumbnail_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuCB6Bz5ITF_Uwc--cQRnebmMUcTnxHDVgzpQuNSWG8SY2rwdo0Rqils5iDaNOww2HtDFjh1IZIEME0Y-oQSzsCnK3QPPAT-QIqpnPTEy_MaGPXf5vsVL7qbCSAuXvQUpWPYXadCWQPUnulhnyTdTX16sjoMt8eig8qTif6ueutQksBaqHtA9QnBfAgGHIakFyf3o54J5CJvb4IjgGJkXMVmaUMHZ63n16yqKJJtXcvr8kYsrbaEcbguc17Pt-xRdYUOG-uZwzz6Tis",
+          "overlay_label": "Flipkart"
+        },
+        {
+          "id": "prod-015",
+          "title": "Charging Cable",
+          "description": "Fast charging",
+          "price": "20",
+          "thumbnail_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuDBYR7PtSh3wGEOFTLa1mcovQE4V71-GZhw65izhg-L6w-NKNW5pGF8rO8hDgz8Vn_bp01ULyaq7XdvCx0cOsJHPw8qYwQ5dQuxDrxLnPjjCL4EzzUwX463ffu_yPvkTdbXvhjrumuXKhjV1O-t4mULSjzb8yDyWH1ecvIsMPme9NzCrLoQ7eIJJDNFxaa_aMe8f9fRdzWs3cLM_7V3_aKyP6uc4CAkmcj_MBYhPt-qaaMJZwk6vu-_TFFxk1NUGYM2zriU24JWS1k",
+          "overlay_label": "Flipkart"
+        },
+        {
+          "id": "prod-016",
+          "title": "Power Bank",
+          "description": "Stay powered on the go",
+          "price": "40",
+          "thumbnail_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuBWrIEMy9aqREokpHE3zEpdvLbVWawb3wWmEPmldHonIC4HhaHz43ZqfcdN79X35B3GwlPnx-4GPAipGkxs2asWcSdSoMdTJGqEXEGU1SUzNL8yL3cs4zBToGjxx4xOukqcBIwqfLJAB1PXUY40Np1EuUL0y_hIH5jcKfs1EnqJMtPJ-JhublxhdFltCd-MJ_4DuxDnSYmt1TTJzBtc6PT59--Wh0O9KM-GQnO4z8MYD0U8TgtYx_kxokH3vWZUhhnF2Wy7i94PFB0",
+          "overlay_label": "Flipkart"
+        },
+        {
+          "id": "prod-017",
+          "title": "Phone Case",
+          "description": "Protect your device",
+          "price": "12",
+          "thumbnail_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuDhgpV5FY49WiNeBIgkKSZiwK00xyAPO-cXStdkK-opwq1Xo9OZt8t-rXlUsY8ZiNvyb7o7qMRHeH0ZMAt-yxszcxXfIpVqMx1avnqqQFZcI2F_vZDwba7W20avWfdPiZNTc68I0zeqDcqAla9omcF-OkfZcpOe9lj6iRKlLJnbLzcw6XnPygfYE27az8ab1hNY6Ssr7LWurflUQwUQPOnlsPmYbpUDhXUdwBovGtjH-MRu0O7dpBmYBCp-YpkV-43ClPZqYoddnkM",
+          "overlay_label": "Flipkart"
+        },
+        {
+          "id": "prod-018",
+          "title": "Screen Protector",
+          "description": "Scratch-resistant",
+          "price": "8",
+          "thumbnail_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuA3PyJP33wUdVvvvwQ8ZqVC3hhGDpxvoDFBRmz3Y41FuUq9V3oFb3NGLA8RYKd1FEWScAmFod7RVrUsRXbOrymUse-GYdOsDPfzbptxnQD-5I4sVGDT1cEU8oCowucWV2zmLe75QKqN3MLNeB9P4-VSaN_bVGW2HbODCwkuBfFwfXh9pt0WoLL_cAJIAntgDgysjEOnNUJ28dOhWU32MKQYOkS0XoO-TQkv4xGD6wW9t5pFw_HPokygZspX5pnsMGPmrVX5JNUXPFs",
+          "overlay_label": "Flipkart"
+        }
+      ]
+    }
+  ]
+}

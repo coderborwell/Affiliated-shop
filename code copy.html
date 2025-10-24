@@ -1,0 +1,521 @@
+<html>
+  <head>
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="" />
+    <link
+      rel="stylesheet"
+      as="style"
+      onload="this.rel='stylesheet'"
+      href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Work+Sans%3Awght%40400%3B500%3B700%3B900"
+    />
+
+    <title>Stitch Design</title>
+    <link rel="icon" type="image/x-icon" href="data:image/x-icon;base64," />
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <script src="./index.js"></script>
+
+    <!-- <script>
+      console.log('Fetching JSON data...');
+      var METADATA = {};
+      (async () => {
+        const response = await fetch('./productMetaData.json');
+        const data = await response.json();
+        console.log('JSON data:', data);
+        METADATA = data;
+      })();
+    </script> -->
+
+  </head>
+  <body>
+    <div class="relative flex h-auto min-h-screen w-full flex-col bg-slate-50 group/design-root overflow-x-hidden" style='font-family: "Work Sans", "Noto Sans", sans-serif;'>
+      <div class="layout-container flex h-full grow flex-col">
+        <header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#e7edf4] px-10 py-3">
+          <div class="flex items-center gap-8">
+            <div class="flex items-center gap-4 text-[#0d141c]">
+              <div class="size-4">
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z"
+                    fill="currentColor"
+                  ></path>
+                </svg>
+              </div>
+              <h2 class="text-[#0d141c] text-lg font-bold leading-tight tracking-[-0.015em]">ShopSmart</h2>
+            </div>
+            <div class="flex items-center gap-9">
+              <a class="text-[#0d141c] text-sm font-medium leading-normal" href="#">Home</a>
+              <a class="text-[#0d141c] text-sm font-medium leading-normal" href="#">Shop</a>
+              <a class="text-[#0d141c] text-sm font-medium leading-normal" href="#">About</a>
+              <a class="text-[#0d141c] text-sm font-medium leading-normal" href="#">Contact</a>
+            </div>
+          </div>
+          <div class="flex flex-1 justify-end gap-8">
+            <label class="flex flex-col min-w-40 !h-10 max-w-64">
+              <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+                <div
+                  class="text-[#49739c] flex border-none bg-[#e7edf4] items-center justify-center pl-4 rounded-l-lg border-r-0"
+                  data-icon="MagnifyingGlass"
+                  data-size="24px"
+                  data-weight="regular"
+                >
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                    <path
+                      d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"
+                    ></path>
+                  </svg>
+                </div>
+                <input
+                  placeholder="Search"
+                  class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#0d141c] focus:outline-0 focus:ring-0 border-none bg-[#e7edf4] focus:border-none h-full placeholder:text-[#49739c] px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal"
+                  value=""
+                />
+              </div>
+            </label>
+            <div class="flex gap-2">
+              <button
+                class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-[#e7edf4] text-[#0d141c] gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5"
+              >
+                <div class="text-[#0d141c]" data-icon="Heart" data-size="20px" data-weight="regular">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20px" height="20px" fill="currentColor" viewBox="0 0 256 256">
+                    <path
+                      d="M178,32c-20.65,0-38.73,8.88-50,23.89C116.73,40.88,98.65,32,78,32A62.07,62.07,0,0,0,16,94c0,70,103.79,126.66,108.21,129a8,8,0,0,0,7.58,0C136.21,220.66,240,164,240,94A62.07,62.07,0,0,0,178,32ZM128,206.8C109.74,196.16,32,147.69,32,94A46.06,46.06,0,0,1,78,48c19.45,0,35.78,10.36,42.6,27a8,8,0,0,0,14.8,0c6.82-16.67,23.15-27,42.6-27a46.06,46.06,0,0,1,46,46C224,147.61,146.24,196.15,128,206.8Z"
+                    ></path>
+                  </svg>
+                </div>
+              </button>
+              <button
+                class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-[#e7edf4] text-[#0d141c] gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5"
+              >
+                <div class="text-[#0d141c]" data-icon="ShoppingBag" data-size="20px" data-weight="regular">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20px" height="20px" fill="currentColor" viewBox="0 0 256 256">
+                    <path
+                      d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,160H40V56H216V200ZM176,88a48,48,0,0,1-96,0,8,8,0,0,1,16,0,32,32,0,0,0,64,0,8,8,0,0,1,16,0Z"
+                    ></path>
+                  </svg>
+                </div>
+              </button>
+            </div>
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+              style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAmQXN6l6m4_hKFysZU9tTlEIVQmlP_cVBOZuqV2P47xQgfp8zO3UCIaVjfglr9zvj9UitNpqOJzy4NnXDfAOKEZZBJNyxtRongwoSkOeniaYWBpP6kYqu4Pi1LEY_acdDtSaNZXwL59roQt3IAAN2C16lTlKs3gbCEJz9g2OdVTikFemFOuQ-penryhHf31DdeCpkK4XFEsHsqYdf5eKSkQUeOZ_ZyPwa1OKZswy7XMXLJwF24q0x5C9cJCDgbs7lZv852sHcydiE");'
+            ></div>
+          </div>
+        </header>
+        <!-- <div class="px-40 flex flex-1 justify-center py-5"> -->
+        <div class="px-5 py-5">
+          <!-- <div class="layout-content-container flex flex-col max-w-[960px] flex-1"> -->
+          <div class="layout-content-container flex flex-col">
+
+
+            <!-- banner start -->
+            <div class="container">
+
+              <!-- banner item 01 -->
+
+              <!-- <div class="@[480px]:px-4 @[480px]:py-3">
+                <div
+                  class="bg-cover bg-center flex flex-col justify-end overflow-hidden bg-slate-50 @[480px]:rounded-lg min-h-80"
+                  style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0) 25%), url("https://rukminim2.flixcart.com/fk-p-flap/3240/540/image/2e0cab94b70697c9.jpeg?q=60");'
+                  style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0) 25%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBCmVpdyL8LoIoKEtPBbYimF12LbGVtyIO1xaMgI2Gjnb3kvYLPscWg-4IFVSkSjT0PFww9yYgetjb-YebV2viYBQQQYOJaLxvYAdwUOnCMD8MSPUJNbW9w9k8Udv1PlG64RFOyzDLx4voU1PbvB5v0IKU8I2CZDghgojCAeTgBgGsWfkSTvItDx4l2xqSqxQHAwUCfa5JsAfviUYIpBhhNaeFE-8ldiqXJ-8DGhQWBavnpwzwBmpBAcW30CC9roTlEZCgW_NuvlSI");'
+                >
+                  <div class="flex p-4"><p class="text-white tracking-light text-[28px] font-bold leading-tight">Wireless Headphones</p></div>
+                </div>
+              </div> -->
+              
+              <!-- banner item 01 -->
+              
+            </div>
+            <!-- banner end -->
+
+
+            <h2 class="text-[#0d141c] text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Featured Products</h2>
+            <div class="flex overflow-y-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+
+
+              <div class="flex items-stretch p-4 gap-3">
+
+                <!-- Product Card -->
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg bg-slate-50 shadow-[0_0_4px_rgba(0,0,0,0.1)] min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAmlR0MmMZjob16Igyy7t8kkFIUyTyUX-kUWgw3XRr9LN6uF6XWG1wHjHVplVwA4ulRKmM4wswHNXfveLrV7slakv4fczuCRVeXzYu16TGd3RmS72QCPtRVKlk8hPYRv1kh59enmsHLVoUyz5ICUQ-ZNrBMKFMkuksEBigtX4RtgpDVYJs2i22rWkRnqG3My9yieWwRRj4gCRoVY9sNjWjsITY2B4GHxYIkNp2eAqd0ZMzkYZrPAGYJYDvb-dxDuJLhyRWqMztsb1E");'
+                  ></div>
+                  <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                    <div>
+                      <p class="text-[#0d141c] text-base font-medium leading-normal">Portable Bluetooth Speaker</p>
+                      <p class="text-[#49739c] text-sm font-normal leading-normal">Take your music anywhere $40</p>
+                    </div>
+                    <button
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#e7edf4] text-[#0d141c] text-sm font-bold leading-normal tracking-[0.015em]"
+                    >
+                      <span class="truncate">Flipkart</span>
+                    </button>
+                  </div>
+                </div>
+                <!-- Product Card -->
+
+
+                
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg bg-slate-50 shadow-[0_0_4px_rgba(0,0,0,0.1)] min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDzhmgfkPWUe8g3Vh_-oPm3PRCjRY2zdW-uygDYRWQXymB19f3g-_vrvX7tegzUt_McWWy5LbzEyeGPjyivKH5xDNKBkgls3ABe98R2h_5xaA9nYV0n4H7DmbzbMYiTVS2xI_jNM9U_Kum6u5vU9e4cjuM-eTHYLY4Becka7eC3yAoIsyf9jTUupN1g_wdIjPD6euPwffl0BPjsSTQ65NceC0Vkn8wSeRcZf3LjmmarsJmzEmcVRA35bl63xNDjSLdH3i1jjEaIOEw");'
+                  ></div>
+                  <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                    <div>
+                      <p class="text-[#0d141c] text-base font-medium leading-normal">Noise Cancelling Earbuds</p>
+                      <p class="text-[#49739c] text-sm font-normal leading-normal">Crystal clear audio $60</p>
+                    </div>
+                    <button
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#e7edf4] text-[#0d141c] text-sm font-bold leading-normal tracking-[0.015em]"
+                    >
+                      <span class="truncate">Flipkart</span>
+                    </button>
+                  </div>
+                </div>
+
+
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg bg-slate-50 shadow-[0_0_4px_rgba(0,0,0,0.1)] min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDHsu7wWAadKNV-Z35qWQmRUFkDhfh8apaDl6dYVaKimbfT30lwqnusyujg1wMNqUaNDEN8RWv92zHn5cEIMTVlDreOvvdWR8AXHwOrMBWqVDlj2QOhAWKlX44TQH9tVRh_6yqqCrAX37FKiUo9VmLjPzumyyN_ztJZOfK3F8nHi0YS6f5FNFx_9paJvNYnhMLAsU_iaTJMd3BeXJJymYN_ngmrukOEusIFooM0A1I8dSZaCSBZyACBRiCTz5WXxEMhkMUD4uy9ftQ");'
+                  ></div>
+                  <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                    <div>
+                      <p class="text-[#0d141c] text-base font-medium leading-normal">Wireless Headphones</p>
+                      <p class="text-[#49739c] text-sm font-normal leading-normal">Immersive sound experience $100</p>
+                    </div>
+                    <button
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#e7edf4] text-[#0d141c] text-sm font-bold leading-normal tracking-[0.015em]"
+                    >
+                      <span class="truncate">Flipkart</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg bg-slate-50 shadow-[0_0_4px_rgba(0,0,0,0.1)] min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB4tov-gVE3_jTsATBVpZRZwGP3DLdgGmYicCXpooxoYJahn2npXygEsX8_3CvX0VvbRWECmrWiBpJhI0Q57jekHV73VhS8W0mQ55LqlDrPx9fhW4dScBeAcTNlg-9QkRXpnnthNOoSXIBDIXcNB-E18e0tu6v3Ux9XCGc7FvCDyaYdKHVrVFZmz7ma2iy8334sxpaH2vSsPz_mHTqgLuYjy8H2QSCBCwkq7tXkQciCj9ys1lgb8MH4LqJRZdG4MTi13UYhdML97Ng");'
+                  ></div>
+                  <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                    <div>
+                      <p class="text-[#0d141c] text-base font-medium leading-normal">Smart Watch</p>
+                      <p class="text-[#49739c] text-sm font-normal leading-normal">Track your fitness goals $70</p>
+                    </div>
+                    <button
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#e7edf4] text-[#0d141c] text-sm font-bold leading-normal tracking-[0.015em]"
+                    >
+                      <span class="truncate">Flipkart</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              
+            </div>
+            <h2 class="text-[#0d141c] text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">New Arrivals</h2>
+            <div class="flex overflow-y-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+              <div class="flex items-stretch p-4 gap-3">
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg bg-slate-50 shadow-[0_0_4px_rgba(0,0,0,0.1)] min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAvS5bf7DZWenOd_tm3x0t9wPUCn01X8CCH_lYKS7309jCLSZnRnwXE6p3fjrdN_UVhcqQ2FXQ1jyrGvi9Zw_KXVPXiLR2ysVAlL4wqerYjd6hw9I8nhTJgebmsXtoXNnx0cvm0wTGxSTdGe2uOkQWYY0ZQLxb2NQnvct3i4tfeOFWFY09q2EWxtwHTWjEC6CfLTNsKlXfvSvvNBxxJ1LzQ4v34WmUFNv7uKDAjqTiAo-tetaIEofkTHDbB0sYFfWptR4cMtfPjX4A");'
+                  ></div>
+                  <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                    <div>
+                      <p class="text-[#0d141c] text-base font-medium leading-normal">Leather Wallet</p>
+                      <p class="text-[#49739c] text-sm font-normal leading-normal">Classic and durable $30</p>
+                    </div>
+                    <button
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#e7edf4] text-[#0d141c] text-sm font-bold leading-normal tracking-[0.015em]"
+                    >
+                      <span class="truncate">Flipkart</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg bg-slate-50 shadow-[0_0_4px_rgba(0,0,0,0.1)] min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCwSZ6K4gCcsI2AXXcolfnr085F2O_qjZcRmqxHpl6kJqasNKdoO39Q5vSxsvZRyGRIFFJPNUSKKmEw2d3zo78sELT27fFdqqBB1Kq4amCCo5nxssZnuyNOBuRUVQzbe8mz_EX3Er44Q7IVNAmYjhnvRaLYzTgxHeViAYyGvpAAVrw1-HfHaCPPrORPxsOukvvbLOaYXn-Sl3FoEZSlTEAj_wB4_UT_WnM57Fasy0r3T7NWHhLtMEI2uCUKhj6dHdKfQPpQh0g1eag");'
+                  ></div>
+                  <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                    <div>
+                      <p class="text-[#0d141c] text-base font-medium leading-normal">Sunglasses</p>
+                      <p class="text-[#49739c] text-sm font-normal leading-normal">Stylish eye protection $50</p>
+                    </div>
+                    <button
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#e7edf4] text-[#0d141c] text-sm font-bold leading-normal tracking-[0.015em]"
+                    >
+                      <span class="truncate">Flipkart</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg bg-slate-50 shadow-[0_0_4px_rgba(0,0,0,0.1)] min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCc3U7nQjjRnBMHp_pMnabtN202AGP9LTwEgr-bVmB9dwiLS8FACUG__WEwLAz57XPKcreRzJWVxL-QE7wEKXSDJOJQJRVQpkJtDIGBHhWs850INso9M134GyHCv9VD9C9RMQ64905P4-I_-n_G0KOyMBYfQ-QyzuHgjK7xDwIX4uLS2DsGNO7It9Vir3iZCVLozxXWRjKoKCJoJVLB8yv7lf0YXeOXa7cGj8J59iQzoya8k5cqABQwW8UI0D3KbtGznP7mF1JUbTI");'
+                  ></div>
+                  <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                    <div>
+                      <p class="text-[#0d141c] text-base font-medium leading-normal">Travel Backpack</p>
+                      <p class="text-[#49739c] text-sm font-normal leading-normal">Carry your essentials $90</p>
+                    </div>
+                    <button
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#e7edf4] text-[#0d141c] text-sm font-bold leading-normal tracking-[0.015em]"
+                    >
+                      <span class="truncate">Flipkart</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg bg-slate-50 shadow-[0_0_4px_rgba(0,0,0,0.1)] min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAzNzUdykjmaqJ4JWo2zr9zjz8jPpbtGZwOc-3gFlPcozHzrNIKw1RYjsNF5fHIcbYfPgTY9XMJCJeBCLDm_Tvlh8AAvOcPWwnoigFmkQjoYBQAHGMRwQcb8voJfXE-8hiko8iqxkgoHHROWezXWNXtsvVRIGDuRrj7ybx_Ez_rtiPqKWFMjirI8B_qrZAR3Aj-RqvD1cIJ2p3_uPOW4PUHqiwxnEl9tKmYr8VudoT46n8MqUKx8cWDo0D3CmIC7_IGElJH41zYUBM");'
+                  ></div>
+                  <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                    <div>
+                      <p class="text-[#0d141c] text-base font-medium leading-normal">Running Shoes</p>
+                      <p class="text-[#49739c] text-sm font-normal leading-normal">Comfortable and supportive $110</p>
+                    </div>
+                    <button
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#e7edf4] text-[#0d141c] text-sm font-bold leading-normal tracking-[0.015em]"
+                    >
+                      <span class="truncate">Flipkart</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg bg-slate-50 shadow-[0_0_4px_rgba(0,0,0,0.1)] min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDgejGkC0TvgYSS3Kea9g0YA_wM0pq65f7kxzO2zocxfZqRhHX-8U200reAHT0CBsAp5FLT9Kq3kooDwANAXzFdIONCTTWU7Wb6bIW4nCO_dBSr-AKzfR8s57fJwQ7b4HkLaVhcm4xQIChQeRhBCyNM85LLyoFIPwZv3uK1K7UZuWsLL7qV-KUFg0EgcJwBN124Lk8zoW9jNcbD7lPwTbJDwpjXQr1t7khCti0Y7qD029K5sJF7Yf_OH8nMrLbTRSHiTweYwsRQKU8");'
+                  ></div>
+                  <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                    <div>
+                      <p class="text-[#0d141c] text-base font-medium leading-normal">Leather Wallet</p>
+                      <p class="text-[#49739c] text-sm font-normal leading-normal">Classic and durable $25</p>
+                    </div>
+                    <button
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#e7edf4] text-[#0d141c] text-sm font-bold leading-normal tracking-[0.015em]"
+                    >
+                      <span class="truncate">Flipkart</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg bg-slate-50 shadow-[0_0_4px_rgba(0,0,0,0.1)] min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCcxwluK3I261C2VoRKt9lX0TyBbL6sjiV03LOTY_L-Ijsa2VnDrTs_A3UzOw8jug5n1dcmpsXoIy5NVfWgSfkXn7qje93IEL6HrYCF0RfVdcsyHeHWpsy-D0VJ2CXbDCkTWWxFG4zaJu9ygIc1MdunwIK67EwVn4GmmqaGjjUEWK5pbJsuPlptpQG_FZ7BHyxXdlKrLNe4yrN-GdYPvE686erdfnHC-xIBDF5C0QLlVd5J6FDTyUpzo9nDUB9MouIZ9E3vbPTCdqA");'
+                  ></div>
+                  <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                    <div>
+                      <p class="text-[#0d141c] text-base font-medium leading-normal">Sunglasses</p>
+                      <p class="text-[#49739c] text-sm font-normal leading-normal">Stylish eye protection $45</p>
+                    </div>
+                    <button
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#e7edf4] text-[#0d141c] text-sm font-bold leading-normal tracking-[0.015em]"
+                    >
+                      <span class="truncate">Flipkart</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <h2 class="text-[#0d141c] text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Best Sellers</h2>
+            <div class="flex overflow-y-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+              <div class="flex items-stretch p-4 gap-3">
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg bg-slate-50 shadow-[0_0_4px_rgba(0,0,0,0.1)] min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBceY4_c7kVCvvWzurF7wKHj7jdtYAmiM0lSZiPtuXM_JgWW63_yfeqCxc22t3ArHJLa81rxSJqFvKDdIVYWU6_vKUjyVF8zaijGpkZzx63-XIS6efOTbI7-EZLXRRn2bex3nU_SSt7UKaUaCOX6OxkO92d3JIEW8VPtYDNn1fJXdm4n7k0ezowmjQ9uYlGz-HRmfLEnhRVRKHioM1zlmYbDfw1TuzRNn_U8ZLtsPAFrkSz1dj0qJ1E3qcxyruveNIsqdRkD2TbUIs");'
+                  ></div>
+                  <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                    <div>
+                      <p class="text-[#0d141c] text-base font-medium leading-normal">Coffee Maker</p>
+                      <p class="text-[#49739c] text-sm font-normal leading-normal">Brew your perfect cup $70</p>
+                    </div>
+                    <button
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#e7edf4] text-[#0d141c] text-sm font-bold leading-normal tracking-[0.015em]"
+                    >
+                      <span class="truncate">Flipkart</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg bg-slate-50 shadow-[0_0_4px_rgba(0,0,0,0.1)] min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD4UUnc0wmpGwCOuQe9o-ujVqOKmMCJAkwioAne9CsvgqfiJCObLMltmxn22y-ycUAZZFT9pSbAL2DbWGPTmxIm9rPvvuqzn4Y-WAgUooF5-vSYKMwtxVZ0Nz18QOJUVRkmhaMMC17-wuvWaldgjr3AiGfZXRCAOtzDORUzdC91D1LOe0nie-98OGbTmhf98aa33N0zTDammguX0uwzWnd_uXJmz9_chMkuVGO0B2ns7x4h2CmV_B5EUIv8IOU3Dkp_EfKavENsaX4");'
+                  ></div>
+                  <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                    <div>
+                      <p class="text-[#0d141c] text-base font-medium leading-normal">Electric Kettle</p>
+                      <p class="text-[#49739c] text-sm font-normal leading-normal">Boil water quickly $35</p>
+                    </div>
+                    <button
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#e7edf4] text-[#0d141c] text-sm font-bold leading-normal tracking-[0.015em]"
+                    >
+                      <span class="truncate">Flipkart</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg bg-slate-50 shadow-[0_0_4px_rgba(0,0,0,0.1)] min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDQiL41V18SiUFZbo8wW8SE2HW3Kx7oSql8tMCK8RqCPaa2kXp8-6CtJ_lmiX34F_AbloFBRmXU2sFh6O_j9f3M2wZtT-7GxJpUgKL64KWaSMm9hhd2u_hH9mCd-eMirbucUppWx_h0Gb8B0yrbIU2uVMLqo64rqqgQ7PiC6BrxHgRsXplCuA3ZJfEUi0DTLPylw2ah-9oyyGuVKqzT2xe9bfG3hNrUbApq8vl5XnsCpFZllNN_sjEemYYPBX28_IVdBLdFW6MAB_Y");'
+                  ></div>
+                  <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                    <div>
+                      <p class="text-[#0d141c] text-base font-medium leading-normal">Toaster Oven</p>
+                      <p class="text-[#49739c] text-sm font-normal leading-normal">Versatile cooking appliance $85</p>
+                    </div>
+                    <button
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#e7edf4] text-[#0d141c] text-sm font-bold leading-normal tracking-[0.015em]"
+                    >
+                      <span class="truncate">Flipkart</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg bg-slate-50 shadow-[0_0_4px_rgba(0,0,0,0.1)] min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCIRTXMcpbVs9akroNPrreGiKNe8nBHZLhsR8UWb1G4U5ghfHpFMBhT0pFk2_nirK6uPkNbyZYpgf1UDqBhsXcbp3XG6HA7jg-56NfCpun4M7ralV2SAs7m9Q7g5I4u934onJeeflvQ07NY5XKeM9yczPOjulrnLgcA_coyr6jNlUZ2RAqH9LfpJWrnbOZMY7jIczaDHqzXxQK-lUM9NTQlwPTA3XA2MKvAOYU2ElR5_d0QcqTJPmrI1R8X3UtqVNsOPCFJgZZURuM");'
+                  ></div>
+                  <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                    <div>
+                      <p class="text-[#0d141c] text-base font-medium leading-normal">Blender</p>
+                      <p class="text-[#49739c] text-sm font-normal leading-normal">Smooth and powerful blending $65</p>
+                    </div>
+                    <button
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#e7edf4] text-[#0d141c] text-sm font-bold leading-normal tracking-[0.015em]"
+                    >
+                      <span class="truncate">Flipkart</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <h2 class="text-[#0d141c] text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Accessories</h2>
+            <div class="flex overflow-y-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+              <div class="flex items-stretch p-4 gap-3">
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg bg-slate-50 shadow-[0_0_4px_rgba(0,0,0,0.1)] min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCX6lR0B_s_pLCq4FUcm_pZGEC_8k0hGjHif8Bqv_L_Pg-NPlBWSUetrFtyByCZoik6EOsnWDpPtubJRBghc3hCWfdBs0gw1RYy10IdfudTo---GfWhUD0soGTIHz_auWKMqsbwv-CdBOaf7_zIrhstfsgHAEhibL0c806SNsvTZc37iOqwltgZZ-IttPuiqJPBakrC4Pdu9c98-Mv3Saqk7KU5la04A3-iUMmySEDKZJf9mCi4sWuAVaPxNUbHjmtCCR6ZDP7Zqg0");'
+                  ></div>
+                  <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                    <div>
+                      <p class="text-[#0d141c] text-base font-medium leading-normal">Phone Case</p>
+                      <p class="text-[#49739c] text-sm font-normal leading-normal">Protect your device $15</p>
+                    </div>
+                    <button
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#e7edf4] text-[#0d141c] text-sm font-bold leading-normal tracking-[0.015em]"
+                    >
+                      <span class="truncate">Flipkart</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg bg-slate-50 shadow-[0_0_4px_rgba(0,0,0,0.1)] min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCB6Bz5ITF_Uwc--cQRnebmMUcTnxHDVgzpQuNSWG8SY2rwdo0Rqils5iDaNOww2HtDFjh1IZIEME0Y-oQSzsCnK3QPPAT-QIqpnPTEy_MaGPXf5vsVL7qbCSAuXvQUpWPYXadCWQPUnulhnyTdTX16sjoMt8eig8qTif6ueutQksBaqHtA9QnBfAgGHIakFyf3o54J5CJvb4IjgGJkXMVmaUMHZ63n16yqKJJtXcvr8kYsrbaEcbguc17Pt-xRdYUOG-uZwzz6Tis");'
+                  ></div>
+                  <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                    <div>
+                      <p class="text-[#0d141c] text-base font-medium leading-normal">Screen Protector</p>
+                      <p class="text-[#49739c] text-sm font-normal leading-normal">Scratch-resistant $10</p>
+                    </div>
+                    <button
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#e7edf4] text-[#0d141c] text-sm font-bold leading-normal tracking-[0.015em]"
+                    >
+                      <span class="truncate">Flipkart</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg bg-slate-50 shadow-[0_0_4px_rgba(0,0,0,0.1)] min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDBYR7PtSh3wGEOFTLa1mcovQE4V71-GZhw65izhg-L6w-NKNW5pGF8rO8hDgz8Vn_bp01ULyaq7XdvCx0cOsJHPw8qYwQ5dQuxDrxLnPjjCL4EzzUwX463ffu_yPvkTdbXvhjrumuXKhjV1O-t4mULSjzb8yDyWH1ecvIsMPme9NzCrLoQ7eIJJDNFxaa_aMe8f9fRdzWs3cLM_7V3_aKyP6uc4CAkmcj_MBYhPt-qaaMJZwk6vu-_TFFxk1NUGYM2zriU24JWS1k");'
+                  ></div>
+                  <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                    <div>
+                      <p class="text-[#0d141c] text-base font-medium leading-normal">Charging Cable</p>
+                      <p class="text-[#49739c] text-sm font-normal leading-normal">Fast charging $20</p>
+                    </div>
+                    <button
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#e7edf4] text-[#0d141c] text-sm font-bold leading-normal tracking-[0.015em]"
+                    >
+                      <span class="truncate">Flipkart</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg bg-slate-50 shadow-[0_0_4px_rgba(0,0,0,0.1)] min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBWrIEMy9aqREokpHE3zEpdvLbVWawb3wWmEPmldHonIC4HhaHz43ZqfcdN79X35B3GwlPnx-4GPAipGkxs2asWcSdSoMdTJGqEXEGU1SUzNL8yL3cs4zBToGjxx4xOukqcBIwqfLJAB1PXUY40Np1EuUL0y_hIH5jcKfs1EnqJMtPJ-JhublxhdFltCd-MJ_4DuxDnSYmt1TTJzBtc6PT59--Wh0O9KM-GQnO4z8MYD0U8TgtYx_kxokH3vWZUhhnF2Wy7i94PFB0");'
+                  ></div>
+                  <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                    <div>
+                      <p class="text-[#0d141c] text-base font-medium leading-normal">Power Bank</p>
+                      <p class="text-[#49739c] text-sm font-normal leading-normal">Stay powered on the go $40</p>
+                    </div>
+                    <button
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#e7edf4] text-[#0d141c] text-sm font-bold leading-normal tracking-[0.015em]"
+                    >
+                      <span class="truncate">Flipkart</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg bg-slate-50 shadow-[0_0_4px_rgba(0,0,0,0.1)] min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDhgpV5FY49WiNeBIgkKSZiwK00xyAPO-cXStdkK-opwq1Xo9OZt8t-rXlUsY8ZiNvyb7o7qMRHeH0ZMAt-yxszcxXfIpVqMx1avnqqQFZcI2F_vZDwba7W20avWfdPiZNTc68I0zeqDcqAla9omcF-OkfZcpOe9lj6iRKlLJnbLzcw6XnPygfYE27az8ab1hNY6Ssr7LWurflUQwUQPOnlsPmYbpUDhXUdwBovGtjH-MRu0O7dpBmYBCp-YpkV-43ClPZqYoddnkM");'
+                  ></div>
+                  <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                    <div>
+                      <p class="text-[#0d141c] text-base font-medium leading-normal">Phone Case</p>
+                      <p class="text-[#49739c] text-sm font-normal leading-normal">Protect your device $12</p>
+                    </div>
+                    <button
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#e7edf4] text-[#0d141c] text-sm font-bold leading-normal tracking-[0.015em]"
+                    >
+                      <span class="truncate">Flipkart</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg bg-slate-50 shadow-[0_0_4px_rgba(0,0,0,0.1)] min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA3PyJP33wUdVvvvwQ8ZqVC3hhGDpxvoDFBRmz3Y41FuUq9V3oFb3NGLA8RYKd1FEWScAmFod7RVrUsRXbOrymUse-GYdOsDPfzbptxnQD-5I4sVGDT1cEU8oCowucWV2zmLe75QKqN3MLNeB9P4-VSaN_bVGW2HbODCwkuBfFwfXh9pt0WoLL_cAJIAntgDgysjEOnNUJ28dOhWU32MKQYOkS0XoO-TQkv4xGD6wW9t5pFw_HPokygZspX5pnsMGPmrVX5JNUXPFs");'
+                  ></div>
+                  <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                    <div>
+                      <p class="text-[#0d141c] text-base font-medium leading-normal">Screen Protector</p>
+                      <p class="text-[#49739c] text-sm font-normal leading-normal">Scratch-resistant $8</p>
+                    </div>
+                    <button
+                      class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#e7edf4] text-[#0d141c] text-sm font-bold leading-normal tracking-[0.015em]"
+                    >
+                      <span class="truncate">Flipkart</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <footer class="flex justify-center">
+          <div class="flex max-w-[960px] flex-1 flex-col">
+            <footer class="flex flex-col gap-6 px-5 py-10 text-center @container">
+              <div class="flex flex-wrap items-center justify-center gap-6 @[480px]:flex-row @[480px]:justify-around">
+                <a class="text-[#49739c] text-base font-normal leading-normal min-w-40" href="#">Privacy Policy</a>
+                <a class="text-[#49739c] text-base font-normal leading-normal min-w-40" href="#">Terms of Service</a>
+                <a class="text-[#49739c] text-base font-normal leading-normal min-w-40" href="#">Shipping &amp; Returns</a>
+              </div>
+              <p class="text-[#49739c] text-base font-normal leading-normal">© 2024 ShopSmart. All rights reserved.</p>
+            </footer>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>
